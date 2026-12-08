@@ -1,0 +1,7 @@
+# One Family is a private household ledger; keep crawlers out of user data.
+User-agent: *
+Disallow: /auth
+Disallow: /settings
+Disallow: /transactions
+Disallow: /accounts
+Allow: /
